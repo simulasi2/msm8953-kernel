@@ -17,7 +17,7 @@ jobs:
           arch: arm64
           aosp-gcc: true
           aosp-clang: true
-          android-version: 12
+          android-version: 14
           ccache: true
           aosp-clang-version: r487747c
           anykernel3: true
