@@ -18,7 +18,6 @@ jobs:
           aosp-gcc: true
           aosp-clang: true
           android-version: 12
-          ccache: true
           aosp-clang-version: r416183b1
           anykernel3: true
           extra-cmd: CXXFLAGS="-flto=thin" LDFLAGS="-flto=thin" CFLAGS="-flto=thin"
