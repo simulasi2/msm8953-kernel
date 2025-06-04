@@ -1,0 +1,25 @@
+name: Build Kernel
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-kernel:
+    name: Build Kernel
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Build
+        uses: dabao1955/kernel_build_action@main
+        with:
+          kernel-url: https://github.com/simulasi2/msm8953-kernel
+          kernel-branch: main
+          config: tissot_defconfig
+          arch: arm64
+          aosp-gcc: true
+          aosp-clang: true
+          android-version: 12
+          ccache: true
+          aosp-clang-version: r487747c
+          anykernel3: true
+          extra-cmd: CXXFLAGS="-flto=thin" LDFLAGS="-flto=thin" CFLAGS="-flto=thin"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
