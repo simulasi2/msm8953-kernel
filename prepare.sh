@@ -1,5 +1,5 @@
 if [ "$(grep -oP '(?<=DISTRIB_CODENAME=).*' /etc/lsb-release)" = "noble" ]; then
-	true
+	sudo apt update
 else
 	sudo sed -i 's/focal/noble/' /etc/apt/sources.list
 	sudo rm -rf /etc/apt/sources.list.d/
